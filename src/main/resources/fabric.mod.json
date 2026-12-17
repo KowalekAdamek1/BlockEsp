@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "blockesp",
+  "version": "${version}",
+  "name": "Block ESP",
+  "description": "Ramki 3D wokół wybranych bloków.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.blockesp.BlockEsp"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
